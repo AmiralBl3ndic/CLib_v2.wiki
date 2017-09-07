@@ -29,7 +29,10 @@
 ## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Section:-Random-management">Random management</a>
 <ul>
 <li>
-<a href=""></a>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-init_random()">init_random</a>
+</li>
+<li>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-random_int(int-infBound,-int-supBound)">random_int</a>
 </li>
 </ul>
 
