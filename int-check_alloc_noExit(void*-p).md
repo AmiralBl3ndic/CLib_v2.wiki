@@ -5,11 +5,11 @@
 
 ***
 ### <u>Parameters:</u>
-* void* p: the pointer to check
+* <b>void* p</b>: the pointer to check
 
 ### <u>Return values:</u>
-* `0` if pointer is `NULL` or `0` (badly allocated)
-* `1` if pointer is not `NULL` and not `0` (correctly allocated)
+* <b>`0`</b> if pointer is `NULL` or `0` (badly allocated)
+* <b>`1`</b> if pointer is not `NULL` and not `0` (correctly allocated)
 
 ***
 
