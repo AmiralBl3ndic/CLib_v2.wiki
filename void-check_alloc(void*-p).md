@@ -6,7 +6,7 @@
 ***
 
 ### <u>Parameters:</u>
-* void* p: the pointer to check
+* <b>void* p</b>: the pointer to check
 
 ***
 
