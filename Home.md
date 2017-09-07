@@ -10,3 +10,5 @@
 ## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Section:-Random-management">Random management</a>
 
 ## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Section:-Linked-Lists-management">Linked Lists management</a>
+
+## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Ergonomy-management">Ergonomy management</a>
