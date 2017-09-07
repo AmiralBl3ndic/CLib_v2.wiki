@@ -8,3 +8,11 @@
 ### <u>Parameters:</u>
 * void* p: the pointer to check
 
+***
+
+### <u>Example:</u>
+```
+int* myPointer = malloc(sizeof(int));
+check_alloc(myPointer);
+```
+
