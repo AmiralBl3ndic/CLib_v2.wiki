@@ -10,3 +10,14 @@
 ### <u>Return values:</u>
 * `0` if pointer is `NULL` or `0` (badly allocated)
 * `1` if pointer is not `NULL` and not `0` (correctly allocated)
+
+***
+
+### <u>Example:</u>
+```
+int* myPointer = malloc(sizeof(int));
+if (check_alloc_noExit(myPointer) == 0)
+{
+    //Code in case of bad allocation
+}
+```
