@@ -4,7 +4,7 @@
 ## You do not need to check the allocation of your pointer with this function
  ****
 ## Warning
-**Using this function may cause the program to stop if a problem occurs with allocation, due to use of function `void check_alloc(void* p)`**
+**Using this function may cause the program to stop if a problem occurs with allocation, due to use of function <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-check_alloc(void*-p)">`void check_alloc(void* p)`</a>**
 ***
 
 ### <u>Parameters:</u>
