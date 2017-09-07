@@ -1,4 +1,7 @@
 # <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-check_alloc(void*-p)">check_alloc</a>
+
 # <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-check_alloc_noExit(void*-p)">check_alloc_noExit</a>
-# <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_int_array(int-dim1,-int-dim2)">new_2D_int_array</a>
+
 # <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_float_array(int-dim1,-int-dim2)">new_2D_float_array</a>
+
+# <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_int_array(int-dim1,-int-dim2)">new_2D_int_array</a>
