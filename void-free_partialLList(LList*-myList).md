@@ -5,10 +5,10 @@
 ## Warning
 <b>Using this function is not recommended and hazardous, it is not totally safe regarding memory freeing, better use <a href="">`free_LList(LList* myList)`</a></b>
 ***
-### <b>Parameters</b>:
+### <u>Parameters</u>:
 * <b>LList* myList</b>: pointer on the element (node) of the list from which to free
 ***
-### <b>Example</b>:
+### <u>Example</u>:
 ```
 LList* list = init_LList(8);
 
