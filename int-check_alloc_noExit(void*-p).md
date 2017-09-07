@@ -1,4 +1,4 @@
-# `check_alloc_noExit(void* p)`
+# `int check_alloc_noExit(void* p)`
 
 ## This function checks if a given pointer is correctly allocated (if it does point on something that is not `0` or `NULL`)
 ## Contrary to `check_alloc(void* p)`, this function will not cause the program to stop if the pointer is badly allocated
