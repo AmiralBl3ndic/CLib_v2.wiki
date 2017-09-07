@@ -1,19 +1,19 @@
 Allocation management
 <ul>
 <li>
-    [check_alloc](https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-check_alloc(void*-p))
+    <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-check_alloc(void*-p)">check_alloc</a>
 </li>
 <li>
-    [check_alloc_noExit](https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-check_alloc_noExit(void*-p))
+    <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-check_alloc_noExit(void*-p)">check_alloc_noExit</a>
 </li>
 </ul>
 
 Arrays management
 <ul>
 <li>
-    [new_2D_int_array](https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_int_array(int-dim1,-int-dim2))
+    <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_int_array(int-dim1,-int-dim2)">new_2D_int_array</a>
 </li>
 <li>
-    [new_2D_float_array](https://github.com/AmiralBl3ndic/CLib_V2/wiki/float**-new_2D_float_array(int-dim1,-int-dim2))
+    <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int**-new_2D_float_array(int-dim1,-int-dim2)">new_2D_float_array</a>
 </li>
 </ul>
