@@ -1,0 +1,12 @@
+# `check_alloc_noExit(void* p)`
+
+## This function checks if a given pointer is correctly allocated (if it does point on something that is not `0` or `NULL`)
+## Contrary to `check_alloc(void* p)`, this function will not cause the program to stop if the pointer is badly allocated
+
+***
+### <u>Parameters:</u>
+* void* p: the pointer to check
+
+### <u>Return values:</u>
+* `0` if pointer is `NULL` or `0` (badly allocated)
+* `1` if pointer is not `NULL` and not `0` (correctly allocated)
