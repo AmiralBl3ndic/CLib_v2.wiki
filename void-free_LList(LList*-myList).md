@@ -2,10 +2,10 @@
 
 ## This function frees the entire LList given as parameter
 ***
-### <b>Parameters</b>:
+### <u>Parameters</u>:
 * <b>LList* myList</b>: pointer on any element (node) of the LList to free
 ***
-### <b>Example</b>:
+### <u>Example</u>:
 ```
 LList* list = init_LList(8);
 
