@@ -1,3 +1,5 @@
+# <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki">Home</a>
+
 ## Allocation management
 <ul>
 <li>
