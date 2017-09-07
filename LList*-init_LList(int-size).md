@@ -2,13 +2,13 @@
 
 ## Initializes a linked list (<a href="">LList</a>)
 ***
-### <b>Parameters</b>:
+### <u>Parameters</u>:
 * <b>int size</b>: the size of the LLinked list to initialize
 
-### <b>Return values<b/>:
+### <u>Return values<u/>:
 * Pointer on the first element of the initialized LList
 ***
-### <b>Example</b>:
+### <u>Example</u>:
 ```
 //Inits a linked list of 8 elements
 LList* myList = init_LList(8);
