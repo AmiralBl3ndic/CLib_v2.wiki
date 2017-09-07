@@ -1,0 +1,1 @@
+# <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-clear_screen()">clear_screen</a>
