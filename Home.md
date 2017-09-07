@@ -13,3 +13,7 @@
 
 ## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Section:-Random-management">Random management</a>
 
+***
+
+This library is free to use, but may not be stable. Some functions remains to test
+
