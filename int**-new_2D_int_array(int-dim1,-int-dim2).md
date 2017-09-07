@@ -8,8 +8,8 @@
 ***
 
 ### <u>Parameters:</u>
-* int dim1: the number of sub-arrays
-* int dim2: the size of sub-arrays
+* <b>int dim1</b>: the number of sub-arrays
+* <b>int dim2</b>: the size of sub-arrays
 
 ### <u>Return values:</u>
 * pointer on two dimensionnal int array (`int**`)
