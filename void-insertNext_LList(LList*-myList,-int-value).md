@@ -9,7 +9,7 @@
 * <b>LList* myList</b>: pointer on the active element (node) of the linked list
 * <b>int value</b>: value to insert
 ***
-### <u>Examples</u>:
+### <u>Example</u>:
 ```
 LList* myList = init_LList(8); //Size = 8
 myList->val = 42;
