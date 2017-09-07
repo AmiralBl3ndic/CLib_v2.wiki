@@ -84,3 +84,10 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-getPos_LList(LList*-myList)">getPos_LList</a>
 </li>
 </ul>
+
+## <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/Ergonomy-management">Ergonomy management</a>
+<ul>
+<li>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-clear_screen()">clear_screen</a>
+</li>
+</ul>
