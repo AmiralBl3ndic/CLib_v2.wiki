@@ -39,6 +39,9 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/struct-LList">Struct LList</a>
 </li>
 <li>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-display_LList(LList*-myList)">display_LList</a>
+</li>
+<li>
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-free_LList(LList*-myList)">free_LList</a>
 </li>
 <li>
