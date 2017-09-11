@@ -48,7 +48,7 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-getPos_LList(LList*-myList)">getPos_LList</a>
 </li>
 <li>
-<a href"https://github.com/AmiralBl3ndic/CLib_V2/wiki/getValue_LList(const-LList-myList)">getValue_LList</a>
+<a href"https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-getValue_LList(const-LList-myList)">getValue_LList</a>
 </li>
 <li>
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-goFirst_LList(LList*-myList)">goFirst_LList</a>
@@ -84,7 +84,7 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-size_LList(LList-myList)">size_LList</a>
 </li>
 <li>
-<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void setValue_any_LList(LList* myList, const unsigned int index, const int value)">setValue_any_LList</a>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-setValue_any_LList(LList* myList, const unsigned int index, const int value)">setValue_any_LList</a>
 </li>
 </ul>
 
