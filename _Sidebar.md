@@ -84,10 +84,10 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-size_LList(LList-myList)">size_LList</a>
 </li>
 <li>
-<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-setValue_any_LList(LList* myList, const unsigned int index, const int value)">setValue_any_LList</a>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-setActiveElement_LList(LList*-myList,-const-unsigned-int-index)">setActiveElement_LList</a>
 </li>
 <li>
-<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/int-setActiveElement_LList(LList*-myList,-const-unsigned-int-index)">setActiveElement_LList</a>
+<a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-setValue_any_LList(LList* myList, const unsigned int index, const int value)">setValue_any_LList</a>
 </li>
 </ul>
 
