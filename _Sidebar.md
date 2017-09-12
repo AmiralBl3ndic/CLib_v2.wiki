@@ -39,6 +39,12 @@
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/struct-LList">Struct LList</a>
 </li>
 <li>
+<a href="https://github.com/AmiralBl3ndic/CLib_v2/wiki/LList*-convert_intArray_to_LList(int*-array,-const-unsigned-int-size)">convert_intArray_to_LList</a>
+</li>
+<li>
+<a href="https://github.com/AmiralBl3ndic/CLib_v2/wiki/int*-convert_LList_to_intArray(LList*-myList)">convert_LList_to_intArray</a>
+</li>
+<li>
 <a href="https://github.com/AmiralBl3ndic/CLib_V2/wiki/void-display_LList(LList*-myList)">display_LList</a>
 </li>
 <li>
